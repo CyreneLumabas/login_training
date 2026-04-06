@@ -1,9 +1,11 @@
+import { queryDataInfinite } from "@/components/custom-hooks/queryDataInfinite";
 import NoData from "@/components/partials/NoData";
 import ServerError from "@/components/partials/ServerError";
 import TableSpinner from "@/components/partials/spinners/TableSpinner";
 import Status from "@/components/partials/Status";
 import TableLoading from "@/components/partials/TableLoading";
 import { StoreContext } from "@/store/StoreContext";
+import { useInfiniteQuery } from "@tanstack/react-query";
 import React from "react";
 import { FaArchive, FaEdit, FaHistory, FaTrash } from "react-icons/fa";
 
@@ -11,6 +13,32 @@ const RolesList = ({ setItemEdit }) => {
   const { store, dispatch } = React.useContext(StoreContext);
   const [dataItem, setData] = React.useState(null);
   let counter = 1;
+
+  const {
+    data: result,
+    error,
+    fetchNextPage,
+    hasNextPage,
+    isFetching,
+    isLoading,
+    isFetchingNextPage,
+  } = useInfiniteQuery({
+    queryKey: ["other", search.current.value, store.isSearch],
+    queryFn: async ({ pageParam = 1 }) =>
+      await queryDataInfinite(
+        null, // search endpoint
+        `${apiVersion}/roles/page/${pageParam}`, // list endpoint
+        store.isSearch, // search boolean
+        { searchValue: search.current.value, id: "" }, // search value
+      ),
+    getNextPageParam: (lastPage) => {
+      if (lastPage.page < lastPage.total) {
+        return lastPage.page + lastPage.count;
+      }
+      return;
+    },
+    refetchOnWindowFocus: true, //automatically refetch data when the you are on the page and you switch to another tab or window and then switch back to the page, it will refetch the data. This is useful when you want to make sure that the data is always up to date when you are on the page.
+  });
 
   let theadList = [
     {
