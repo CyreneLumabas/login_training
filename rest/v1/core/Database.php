@@ -14,7 +14,7 @@ class Database
 
         // Localhost
         $host = "localhost";
-        $dbname = "viter_awhai";
+        $dbname = "viter_backend_training";
         $username = "root";
         $password = "";
 
