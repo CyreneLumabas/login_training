@@ -1,0 +1,29 @@
+UPLOAD 
+CONTROLLERS / MODELS 
+    -> rest/v1/controllers/developer/practitioner/delete.php
+    -> rest/v1/controllers/developer/practitioner/functions.php
+    -> rest/v1/models/developer/practitioner/Practitioner.php
+    -> rest/v1/models/developer/settings/services/Services.php
+    -> 
+    ->  
+    ->  
+    ->  
+    ->  
+    ->  
+    ->  
+    -> 
+    -> 
+    ->  
+    ->    
+    ->  
+    ->  
+    ->  
+  
+CORE / HTACCESS / DB-BACKUP
+    -> 
+    -> 
+    -> 
+    -> 
+    -> 
+    -> 
+    -> 

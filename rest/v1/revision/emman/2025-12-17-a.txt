@@ -1,0 +1,28 @@
+request upload jsx
+
+db-backup
+    =>  rest/v1/db-backup/awhai_settings_notification.sql
+        ### NEW TABLES
+
+controllers
+    =>  rest/v1/controllers/developer/booking/filter-by-year-month.php
+    =>  rest/v1/controllers/developer/schedule/filter-by-year-month.php
+    =>  rest/v1/controllers/developer/schedule/functions.php
+    =>  rest/v1/controllers/developer/settings/notification
+    =>  rest/v1/controllers/developer/website/practitioner
+
+models
+    =>  rest/v1/models/developer/booking/Booking.php
+    =>  rest/v1/models/developer/schedule/Schedule.php
+    =>  rest/v1/models/developer/settings/notification/Notification.php
+    =>  rest/v1/models/developer/website/Practitioner.php
+
+htaccess
+### PRACTITIONER ### 
+RewriteRule ^website-practitioner/page/([0-9]+)$ controllers/developer/website/practitioner/page.php?start=$1 [L]
+RewriteRule ^website-practitioner/search$ controllers/developer/website/practitioner/search.php [L] 
+
+### SETTINGS NOTIFICATION ###
+RewriteRule ^notification$ controllers/developer/settings/notification/notification.php [L]
+RewriteRule ^notification/([0-9]+)$ controllers/developer/settings/notification/notification.php?id=$1 [L]
+RewriteRule ^notification/active/([0-9]+)$ controllers/developer/settings/notification/active.php?id=$1 [L]

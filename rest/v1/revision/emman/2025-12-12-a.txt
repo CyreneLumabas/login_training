@@ -1,0 +1,2 @@
+notifications
+    => rest/v1/notifications/templates/booking-template.php

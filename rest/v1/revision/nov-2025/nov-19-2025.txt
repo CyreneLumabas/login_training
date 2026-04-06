@@ -1,0 +1,8 @@
+Upload JSX
+
+    CONTROLLERS
+        -> rest/v1/controllers/developer/settings/user/other/read-associate-by-id.php
+
+    MODELS
+        -> rest/v1/models/developer/practitioner/Practitioner.php
+        -> rest/v1/models/developer/settings/user/other/OtherUser.php

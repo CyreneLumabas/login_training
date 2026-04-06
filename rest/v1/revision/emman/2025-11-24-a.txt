@@ -1,0 +1,27 @@
+request upload jsx
+
+db-backup
+1. rest/v1/db-backup/awhai_practitioner_services.sql
+    ### NOTE NEW TABLE
+2. rest/v1/db-backup/awhai_practitioner.sql
+    ### NOTE NEW COLUMN
+        => `practitioner_country` varchar(128) NOT NULL,
+
+public
+1. public/favicon.ico
+
+controllers
+1. rest/v1/controllers/developer/practitioner/practitioner-services
+2. rest/v1/controllers/developer/practitioner/create.php
+3. rest/v1/controllers/developer/practitioner/delete.php
+4. rest/v1/controllers/developer/practitioner/functions.php
+5. rest/v1/controllers/developer/practitioner/update.php
+
+models
+1. rest/v1/models/developer/practitioner
+
+ht-Access
+### PRACTITIONER SERVICES ###
+RewriteRule ^practitioner-services$ controllers/developer/practitioner/practitioner-services/practitioner-services.php [L]
+RewriteRule ^practitioner-services/([0-9]+)$ controllers/developer/practitioner/practitioner-services/practitioner-services.php?id=$1 [L]
+RewriteRule ^practitioner-services/read-practitioner-services-by-practitioner-id/([0-9]+)$ controllers/developer/practitioner/practitioner-services/read-practitioner-services-by-practitioner-id.php?id=$1 [L]

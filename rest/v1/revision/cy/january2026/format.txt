@@ -1,0 +1,22 @@
+UPLOAD 
+CONTROLLERS / MODELS
+    -> rest/v1/controllers/developer/settings/user/other/functions.php
+    -> rest/v1/controllers/developer/settings/user/other/update-email.php
+    -> rest/v1/controllers/developer/settings/user/other/update.php
+    -> rest/v1/models/developer/settings/user/other/OtherUser.php
+    ->   
+  
+CORE / HTACCESS / DB-BACKUP
+    -> rest/v1/.htaccess
+    -> 
+
+
+UPLOAD 
+CONTROLLERS / MODELS
+    -> rrest/v1/controllers/developer/settings/user/other/functions.php
+    -> rest/v1/controllers/developer/settings/user/other/update-email.php
+    -> rest/v1/models/developer/settings/user/other/OtherUser.php 
+  
+CORE / HTACCESS / DB-BACKUP
+    -> 
+    -> 

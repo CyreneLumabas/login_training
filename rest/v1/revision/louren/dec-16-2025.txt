@@ -1,0 +1,12 @@
+Upload JSX
+
+    CONTROLLERS
+        -> rest/v1/controllers/developer/practitioner/functions.php
+        -> rest/v1/controllers/developer/practitioner/page-active-practitioner.php
+
+    MODELS
+        -> rest/v1/models/developer/practitioner/Practitioner.php
+
+    HTACCESS
+        -> In ### PRACTITIONER ### this is added
+            - RewriteRule ^practitioner/page-active/([0-9]+)$ controllers/developer/practitioner/page-active-practitioner.php?start=$1 [L]

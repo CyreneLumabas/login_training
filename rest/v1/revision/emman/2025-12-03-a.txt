@@ -1,0 +1,30 @@
+request upload jsx
+
+db-backup
+1. rest/v1/db-backup/awhai_booking.sql
+    ### NEW TABLE
+
+controllers
+1. rest/v1/controllers/developer/booking
+2. rest/v1/controllers/developer/schedule/filter-by-year-month.php
+3. rest/v1/controllers/developer/schedule/functions.php
+4. rest/v1/controllers/developer/schedule/update.php
+
+models
+1. rest/v1/models/developer/booking/Booking.php
+2. rest/v1/models/developer/schedule/Schedule.php
+
+ht-access
+### SCHEDULE ###
+RewriteRule ^schedule$ controllers/developer/schedule/schedule.php [L]
+RewriteRule ^schedule/([0-9]+)$ controllers/developer/schedule/schedule.php?id=$1 [L]
+RewriteRule ^schedule/read-associate-by-id/([0-9]+)$ controllers/developer/schedule/read-associate-by-id.php?id=$1 [L]
+RewriteRule ^schedule/filter-by-year-month$ controllers/developer/schedule/filter-by-year-month.php [L]
+
+### BOOKING ###
+RewriteRule ^booking$ controllers/developer/booking/booking.php [L]
+RewriteRule ^booking/([0-9]+)$ controllers/developer/booking/booking.php?id=$1 [L]
+RewriteRule ^booking/page/([0-9]+)$ controllers/developer/booking/page.php?start=$1 [L]
+RewriteRule ^booking/search$ controllers/developer/booking/search.php [L]
+RewriteRule ^booking/read-associate-by-id/([0-9]+)$ controllers/developer/booking/read-associate-by-id.php?id=$1 [L]
+RewriteRule ^booking/filter-by-year-month$ controllers/developer/booking/filter-by-year-month.php [L]

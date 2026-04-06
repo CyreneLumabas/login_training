@@ -1,0 +1,15 @@
+fonts
+    => fonts/open-sans-regular.woff2
+    => fonts/playfair-regular.woff2
+
+db-backup
+    => rest/v1/db-backup/awhai_booking.sql
+
+controllers
+    => rest/v1/controllers/developer/booking
+    => rest/v1/controllers/developer/practitioner/practitioner-services/functions.php
+    => rest/v1/controllers/developer/practitioner/practitioner-services/read-practitioner-services-by-practitioner-id.php
+
+models
+    => rest/v1/models/developer/booking/Booking.php
+    => rest/v1/models/developer/practitioner/PractitionerServices.php

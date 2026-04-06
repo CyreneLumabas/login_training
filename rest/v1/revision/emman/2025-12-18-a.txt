@@ -1,0 +1,11 @@
+request upload jsx
+
+controllers
+    =>  rest/v1/controllers/developer/booking/send-email-booking-status.php
+
+notification
+    =>  rest/v1/notifications/notification-booking-status.php
+    =>  rest/v1/notifications/templates/booking-template-status.php
+
+ht-access
+RewriteRule ^booking/send-email-booking-status$ controllers/developer/booking/send-email-booking-status.php [L]

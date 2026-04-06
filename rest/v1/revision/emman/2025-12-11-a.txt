@@ -1,0 +1,39 @@
+request upload jsx
+
+db-backup
+    => rest/v1/db-backup/awhai_booking.sql
+        ### NEW COLUMN  
+            `booking_practitioner_email` varchar(255) NOT NULL,
+    => rest/v1/db-backup/awhai_schedule.sql
+        ### NEW COLUMN  
+            `booking_practitioner_email` varchar(255) NOT NULL,
+
+controllers
+    =>  rest/v1/controllers/developer/booking/create.php
+    =>  rest/v1/controllers/developer/booking/send-email-booking.php
+    =>  rest/v1/controllers/developer/booking/update.php
+    =>  rest/v1/controllers/developer/schedule/create.php
+    =>  rest/v1/controllers/developer/schedule/functions.php
+    =>  rest/v1/controllers/developer/schedule/update.php
+
+core
+    =>  rest/v1/core/functions.php
+        =>  line 172
+        =>  line 223
+        =>  line 291
+        =>  line 339
+        =>  line 641
+        =>  line 641
+        =>  line 658
+        =>  line 692
+
+models
+    =>  rest/v1/models/developer/booking/Booking.php
+    =>  rest/v1/models/developer/schedule/Schedule.php
+
+notification
+    =>  rest/v1/notifications/notification-booking.php
+    =>  rest/v1/notifications/templates/booking-template.php
+
+rest/v1/.htaccess
+RewriteRule ^booking/send-email-booking$ controllers/developer/booking/send-email-booking.php [L]

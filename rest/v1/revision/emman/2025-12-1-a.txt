@@ -1,0 +1,13 @@
+request upload jsx
+
+db-backup
+1. rest/v1/db-backup/awhai_practitioner_services.sql
+    ### NEW COLUMN  
+        => `practitioner_services_amount` varchar(20) NOT NULL,
+
+controllers
+1. rest/v1/controllers/developer/practitioner/create.php
+2. rest/v1/controllers/developer/practitioner/update.php
+
+models
+1. rest/v1/models/developer/practitioner/Practitioner.php

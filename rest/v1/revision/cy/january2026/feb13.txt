@@ -1,0 +1,10 @@
+UPLOAD 
+CONTROLLERS / MODELS
+    -> rest/v1/controllers/developer/settings/user/other/update-account-email.php
+    -> rest/v1/controllers/developer/settings/user/other/update.php
+    ->   
+  
+CORE / HTACCESS / DB-BACKUP
+    -> rest/v1/.htaccess
+    -> 
+ 

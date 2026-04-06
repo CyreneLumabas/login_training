@@ -1,0 +1,29 @@
+UPLOAD 
+CONTROLLERS   
+    -> 
+    -> 
+    -> 
+    ->  
+    ->  
+    ->  
+    ->  
+    ->  
+    ->  
+  
+MODELS     
+    -> 
+    -> 
+    ->  
+    ->    
+    ->  
+    ->  
+    ->  
+  
+CORE / HTACCESS / DB-BACKUP
+    -> 
+    -> 
+    -> 
+    -> 
+    -> 
+    -> 
+    -> 

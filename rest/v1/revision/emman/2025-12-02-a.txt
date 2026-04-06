@@ -1,0 +1,22 @@
+request upload jsx
+
+db-backup
+1. rest/v1/db-backup/awhai_schedule.sql
+
+controllers
+1. rest/v1/controllers/developer/practitioner/functions.php
+2. rest/v1/controllers/developer/practitioner/search-active-practitioner.php
+3. rest/v1/controllers/developer/schedule
+
+models
+1. rest/v1/models/developer/practitioner/Practitioner.php
+2. rest/v1/models/developer/schedule/Schedule.php
+
+htaccess
+RewriteRule ^practitioner/search-active-practitioner$ controllers/developer/practitioner/search-active-practitioner.php [L]
+### SCHEDULE ###
+RewriteRule ^schedule$ controllers/developer/schedule/schedule.php [L]
+RewriteRule ^schedule/([0-9]+)$ controllers/developer/schedule/schedule.php?id=$1 [L]
+RewriteRule ^schedule/read-associate-by-id$ controllers/developer/schedule/read-associate-by-id.php [L]
+RewriteRule ^schedule/filter-by-year-month$ controllers/developer/schedule/filter-by-year-month.php [L]
+

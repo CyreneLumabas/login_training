@@ -1,0 +1,93 @@
+import { queryData } from "@/components/custom-hooks/queryData";
+import { handleEscape } from "@/components/helpers/functions-general";
+import {
+  setError,
+  setIsStatus,
+  setMessage,
+  setSuccess,
+} from "@/store/StoreAction";
+import { StoreContext } from "@/store/StoreContext";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
+import React from "react";
+import { FaQuestion } from "react-icons/fa";
+import MessageError from "../MessageError";
+import ButtonSpinner from "../spinners/ButtonSpinner";
+
+const ModalStatus = ({
+  mysqlApiStatus,
+  msg,
+  successMsg,
+  queryKey,
+  itemData,
+}) => {
+  const { store, dispatch } = React.useContext(StoreContext);
+  const queryClient = useQueryClient();
+
+  const mutation = useMutation({
+    mutationFn: (values) => queryData(mysqlApiStatus, "put", values),
+    onSuccess: (data) => {
+      // Invalidate and refetch
+      queryClient.invalidateQueries({ queryKey: [queryKey] });
+
+      if (data.success) {
+        dispatch(setIsStatus(false));
+        dispatch(setSuccess(true));
+        dispatch(setMessage(successMsg));
+      }
+      if (!data.success) {
+        dispatch(setError(true));
+        dispatch(setMessage(data.error));
+      }
+    },
+  });
+
+  const handleYes = async () => {
+    // mutate data
+    mutation.mutate(itemData);
+  };
+
+  const handleClose = () => {
+    dispatch(setIsStatus(false));
+  };
+
+  handleEscape(() => handleClose());
+
+  React.useEffect(() => {
+    dispatch(setError(false));
+  }, []);
+
+  return (
+    <>
+      <div className="bg-dark/50 overflow-y-auto overflow-x-hidden fixed top-0 right-0 bottom-0 left-0 z-99 flex justify-center items-center w-full md:inset-0 max-h-full animate-fadeIn">
+        <div className="p-1 w-[350px] animate-slideUp">
+          <div className="bg-white p-6 pt-10 text-center rounded-lg">
+            <FaQuestion className="my-2 mx-auto animate-bounce h-11 w-11 text-red-700" />
+            <p className="text-sm">{msg}</p>
+            {store.error && <MessageError />}
+            <div className="flex items-center gap-1 pt-8">
+              <button
+                type="submit"
+                className="btn-modal-submit"
+                disabled={mutation.isPending}
+                onClick={handleYes}
+              >
+                {mutation.isPending ? <ButtonSpinner /> : "Confirm"}
+              </button>
+              <button
+                type="reset"
+                className="btn-modal-cancel"
+                disabled={mutation.isPending}
+                onClick={handleClose}
+                autoFocus
+              >
+                Cancel
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </>
+  );
+};
+
+export default ModalStatus;

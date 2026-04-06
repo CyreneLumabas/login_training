@@ -1,0 +1,45 @@
+UPLOAD 
+CONTROLLERS   
+    -> rest/v1/controllers/developer/schedule/create.php
+    -> rest/v1/controllers/developer/schedule/functions.php
+    -> rest/v1/controllers/developer/booking/create.php
+    -> rest/v1/controllers/developer/booking/delete.php
+    -> rest/v1/controllers/developer/booking/filter-service-practitioner-by-date.php
+    -> rest/v1/controllers/developer/booking/filter-service-practitioner-time-by-date.php
+    -> rest/v1/controllers/developer/booking/functions.php
+    -> rest/v1/controllers/developer/booking/search-active-practitioner-by-date.php
+    -> rest/v1/controllers/developer/booking/update.php
+    -> rest/v1/controllers/developer/schedule/create.php
+    -> rest/v1/controllers/developer/schedule/filter-available-time-by-date-and-practitioner.php
+    -> rest/v1/controllers/developer/schedule/filter-schedule.php
+    -> rest/v1/controllers/developer/schedule/filter-service-by-date-and-practitioner.php
+    -> rest/v1/controllers/developer/schedule/update.php
+    -> rest/v1/controllers/developer/settings/services/functions.php
+    -> rest/v1/controllers/developer/settings/services/read-active-service.php
+    -> rest/v1/controllers/developer/website/practitioner/page.php
+    -> rest/v1/controllers/developer/website/practitioner/search.php
+    ->  
+    ->  
+    ->  
+    ->  
+  
+MODELS     
+    -> rest/v1/models/developer/booking/Booking.php
+    -> rest/v1/models/developer/schedule/Schedule.php
+    -> rest/v1/models/developer/settings/services/Services.php
+    -> rest/v1/models/developer/website/Practitioner.php
+    -> rest/v1/notifications/templates/booking-template-status.php
+    -> rest/v1/notifications/templates/booking-template.php
+    ->    
+    ->  
+    ->  
+    ->  
+  
+CORE / HTACCESS / DB-BACKUP
+    -> rest/v1/.htaccess
+    -> 
+    -> 
+    -> 
+    -> 
+    -> 
+    -> 
