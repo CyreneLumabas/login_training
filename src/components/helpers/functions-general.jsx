@@ -3,17 +3,16 @@ import React from "react";
 import { Link } from "react-router-dom";
 
 // // Louren, Emman, Cyxy
-// export const urlPath = "http://localhost/react-vite/viter-awhai";
-// export const urlWebPath = "https://awhai.org";
-// export const folderName = `/public`;
-// export const apiVersion = `/v1`;
+export const urlPath = "http://localhost/react-vite/login-training";
+export const folderName = `/public`;
+export const apiVersion = `/v1`;
 
-// export const devApiUrl = `${urlPath}/rest`;
-// export const devBaseImgUrl = `${urlPath}${folderName}/img`;
-// export const devBaseUrl = `${urlPath}`;
-// export const devWebUrl = "/";
-// export const devNavUrl = "/portal";
-// export const setTimeZone = "Asia/Taipei";
+export const devApiUrl = `${urlPath}/rest`;
+export const devBaseImgUrl = `${urlPath}${folderName}/img`;
+export const devBaseUrl = `${urlPath}`;
+export const devWebUrl = "/";
+export const devNavUrl = "/portal";
+export const setTimeZone = "Asia/Taipei";
 
 // // // ONLINE DEMO
 // export const urlPath = "https://demo.frontlinebusiness.com.ph/aw2025/portal";
@@ -28,17 +27,17 @@ import { Link } from "react-router-dom";
 // export const setTimeZone = "Asia/Taipei";
 
 // ONLINE LIVE
-export const urlPath = "https://awhai.org/portal";
-export const urlWebPath = "https://awhai.org";
-export const folderName = `portal`;
-export const apiVersion = `/v1`;
+// export const urlPath = "https://awhai.org/portal";
+// export const urlWebPath = "https://awhai.org";
+// export const folderName = `portal`;
+// export const apiVersion = `/v1`;
 
-export const devApiUrl = `${urlPath}/rest`;
-export const devBaseImgUrl = `${urlPath}/img`;
-export const devBaseUrl = `${urlPath}`;
-export const devWebUrl = "/";
-export const devNavUrl = "/portal";
-export const setTimeZone = "Asia/Taipei";
+// export const devApiUrl = `${urlPath}/rest`;
+// export const devBaseImgUrl = `${urlPath}/img`;
+// export const devBaseUrl = `${urlPath}`;
+// export const devWebUrl = "/";
+// export const devNavUrl = "/portal";
+// export const setTimeZone = "Asia/Taipei";
 
 export const UrlDeveloper = "developer";
 export const UrlAdmin = "admin";

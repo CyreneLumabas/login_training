@@ -6,15 +6,10 @@ class Database
 
     public static function connectDb()
     {
-        // // Development
-        // $host = "localhost";
-        // $dbname = "dbebtpqmtfksdq";
-        // $username = "frontli5_fbs";
-        // $password = "6o~q%}%U^&67";
 
         // Localhost
         $host = "localhost";
-        $dbname = "viter_awhai";
+        $dbname = "viter_backend_trainig";
         $username = "root";
         $password = "";
 

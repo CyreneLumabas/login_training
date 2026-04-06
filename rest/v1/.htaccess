@@ -14,3 +14,5 @@ Header set Access-Control-Allow-Origin \*
 ### FOR UPLOAD PHOTO
 
 RewriteRule ^upload-multiple-files$ core/upload-multiple-files.php [L]
+
+RewriteRule ^roles/page/([0-9]+)$ controllers/developer/settings/role/page.php?start=$1 [L]
