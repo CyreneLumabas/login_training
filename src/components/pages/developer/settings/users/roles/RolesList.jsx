@@ -41,6 +41,7 @@ const RolesList = ({ setItemEdit }) => {
     refetchOnWindowFocus: true, // automatic load when you are on the page
   });
 
+  console.log("sdsds");
   let theadList = [
     {
       class: "min-w-[4rem] w-[5rem]",
